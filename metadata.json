@@ -1,0 +1,7 @@
+{
+  "name": "AURA",
+  "description": "AURA: Sci-Fi 3DoF Route Planner & Immersive Viewer. Features spatial analysis, route plotting, and high-fidelity VR integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
